@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clap Store</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin:0; background-color:#f2f2f2;">
+
+  <!-- NAV -->
+  <nav style="background-color:#111; padding:15px 0;">
+    <center>
+      <ul style="list-style:none; margin:0; padding:0;">
+        <li style="display:inline; margin:0 15px;">
+          <a href="index.html" style="color:#00ffff; text-decoration:none; font-weight:bold;">Inicio</a>
+        </li>
+        <li style="display:inline; margin:0 15px;">
+          <a href="productos.html" style="color:white; text-decoration:none; font-weight:bold;">Productos</a>
+        </li>
+        <li style="display:inline; margin:0 15px;">
+          <a href="cart.html" style="color:white; text-decoration:none; font-weight:bold;">Carrito (0)</a>
+        </li>
+        <li style="display:inline; margin:0 15px;">
+          <a href="contacto.html" style="color:white; text-decoration:none; font-weight:bold;">Contacto</a>
+        </li>
+      </ul>
+    </center>
+  </nav>
+
+  <!-- HEADER -->
+  <header style="background-color:#00bcd4; color:white; text-align:center; padding:40px 20px; border-bottom:4px solid #0097a7;">
+    <h1 style="margin:0; font-size:40px;">🛍️ Clap Store</h1>
+    <p style="font-size:18px;">Nuestros productos:</p>
+  </header>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px; padding:40px;">
+    
+    <div class="producto" style="background:white; width:250px; padding:15px; border-radius:10px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+      <img src="imagenes/camiseta.jpg" alt="Camisetas" style="width:100%; border-radius:10px;">
+      <h3 style="color:#00796b;">Camisetas</h3>
+      <p class="precio" style="font-weight:bold; color:#333;">15,99 €</p>
+      <button disabled style="background-color:#ccc; color:white; border:none; padding:10px 20px; border-radius:5px;">Añadir al carrito</button>
+    </div>
+
+    <div class="producto" style="background:white; width:250px; padding:15px; border-radius:10px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+      <img src="imagenes/taza.jpg" alt="Tazas" style="width:100%; border-radius:10px;">
+      <h3 style="color:#00796b;">Tazas</h3>
+      <p class="precio" style="font-weight:bold; color:#333;">7,99 €</p>
+      <button disabled style="background-color:#ccc; color:white; border:none; padding:10px 20px; border-radius:5px;">Añadir al carrito</button>
+    </div>
+
+    <div class="producto" style="background:white; width:250px; padding:15px; border-radius:10px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+      <img src="imagenes/poster.jpg" alt="Pósters" style="width:100%; border-radius:10px;">
+      <h3 style="color:#00796b;">Pósters</h3>
+      <p class="precio" style="font-weight:bold; color:#333;">9,99 €</p>
+      <button disabled style="background-color:#ccc; color:white; border:none; padding:10px 20px; border-radius:5px;">Añadir al carrito</button>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto" style="background-color:#111; color:white; text-align:center; padding:15px; margin-top:40px; font-size:14px;">
+    © 2025 <b>Clapstore</b> — Todos los derechos reservados
+  </footer>
+
+</body>
+</html>

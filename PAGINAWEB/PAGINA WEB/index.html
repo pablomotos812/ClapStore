@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clap Store</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.5;
+      padding: 20px;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #222;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-bottom: 30px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #ff5722;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #ff5722;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* SECCION INICIO */
+    #inicio {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+    .info, .producto {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .info:hover, .producto:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* Imágenes */
+    .info img, .producto img {
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    /* Titulos */
+    .info h3, .producto h3 {
+      font-size: 1.5rem;
+      color: #ff5722;
+      margin-bottom: 10px;
+    }
+
+    /* Parrafos */
+    .información, .info {
+      font-size: 1rem;
+      color: #131111;
+      margin-bottom: 15px;
+      white-space: pre-wrap;
+    }
+
+    /* Botones */
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background-color: #ff5722;
+      color: white;
+      font-weight: bold;
+      cursor: not-allowed;
+      opacity: 0.6;
+      transition: background-color 0.3s ease;
+    }
+
+    /* FOOTER */
+    footer#contacto {
+      margin-top: 50px;
+      text-align: center;
+      color: #999;
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="cart.html">Carrito (0)</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Clap Store</h1>
+    <p>Moda y cultura urbana en cada prenda</p>
+  </header>
+
+  <!-- inicio -->
+  <section id="inicio">
+    <div class="info">
+      <img src="imagenes/clapstore.ico" alt="Sobre nosotros" />
+      <h3>¿Quiénes somos?</h3>
+      <p class="información">
+        Clap Store es una tienda inspirada en el ritmo del reggaetón y la esencia de la música urbana. 
+        Nacimos para ofrecer ropa con estilo, actitud y autenticidad, creada para quienes viven la calle, el flow y la música.
+      </p>
+      <button disabled>Leer más</button>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/colaboracion.jpg" alt="Colaboraciones" />
+      <h3>Colaboraciones</h3>
+      <p class="info">
+        Hemos trabajado junto a artistas emergentes, DJs y creadores urbanos que comparten nuestra visión. 
+        Cada colección cuenta una historia con ritmo, energía y originalidad.
+      </p>
+      <button disabled>Ver más</button>
+    
+
